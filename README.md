@@ -7,7 +7,7 @@
 
 ## 💻 Sobre o Projeto
 
-O **ExpoMoto** é uma Landing Page moderna e responsiva desenvolvida com foco em **SEO (Search Engine Optimization)** e boas práticas de Front-end. O projeto simula a página de uma loja de motos fictícia, apresentando produtos, receitas e novidades.
+O **ExpoMoto** é uma Landing Page moderna e responsiva desenvolvida com foco em **SEO (Search Engine Optimization)** e boas práticas de Front-end. O projeto simula a página de uma loja de motos fictícia, apresentando produtos e novidades.
 
 Este projeto foi desenvolvido como parte do currículo do curso **Técnico em Desenvolvimento de Sistemas** da Escola **SENAI A. Jacob Lafer**.
 
